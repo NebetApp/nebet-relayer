@@ -1,0 +1,29 @@
+{
+  "name": "nebet-relayer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc -p tsconfig.json",
+    "test-api": "tsx src/test-api.ts",
+    "demo": "tsx src/demo-verification.ts",
+    "demo-complete": "tsx src/demo-verification-complete.ts",
+    "check-proof": "tsx src/demo-verification.ts check",
+    "monitor-proof": "tsx src/demo-verification-complete.ts monitor",
+    "trace-zkverify": "tsx src/trace-zkverify.ts",
+    "trace-proof": "tsx src/trace-zkverify.ts",
+    "verification-flow": "tsx src/trace-zkverify.ts flow"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "p-retry": "^6.0.1",
+    "viem": "^2.37.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.7.1",
+    "typescript": "^5.6.3"
+  }
+}
